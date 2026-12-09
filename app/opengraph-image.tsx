@@ -36,7 +36,7 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", gap: 40, fontSize: 24, color: "#d4d4d8" }}>
           <span>US$14M+ financed</span>
-          <span>10,000+ customers</span>
+          <span>16,000+ customers</span>
           <span>200K+ monthly AI tool users</span>
         </div>
       </div>
