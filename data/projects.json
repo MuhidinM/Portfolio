@@ -93,11 +93,10 @@
     "id": 4,
     "slug": "revy-ai",
     "title": "Revy AI",
-    "description": "AI real-estate assistant: a HeyGen video-avatar agent for buyers, a CRM with AI phone calls (Vapi) for realtors. I built most of the web and Electron apps.",
+    "description": "AI real-estate assistant: a HeyGen video-avatar agent for buyers, a CRM with AI phone calls (Vapi) for realtors. I built most of the website.",
     "image": "/images/projects/reva.png",
     "categories": [
-      "frontend",
-      "desktop"
+      "frontend"
     ],
     "stack": [
       "Next.js 14",
@@ -105,8 +104,7 @@
       "Vercel AI SDK",
       "OpenAI",
       "Supabase",
-      "Stripe",
-      "Electron"
+      "Stripe"
     ],
     "gitUrl": "/",
     "previewUrl": "/",
@@ -117,7 +115,7 @@
       "role": "Frontend engineer · freelance, Upwork client",
       "context": "An AI real-estate assistant with two sides: buyers search US property data by chatting with an AI agent, and realtors run leads and deals in a CRM.",
       "work": [
-        "Most of the web app and the Electron desktop app, in Next.js 14 and TypeScript with the Vercel AI SDK, OpenAI, Supabase and Stripe.",
+        "Most of the website, in Next.js 14 and TypeScript with the Vercel AI SDK, OpenAI, Supabase and Stripe.",
         "For buyers: chat with an AI agent on a HeyGen streaming video avatar to search US property data.",
         "For realtors: a CRM with leads, deals, AI phone calls (Vapi) and virtual staging."
       ],
