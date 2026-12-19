@@ -184,14 +184,14 @@
     "id": 7,
     "slug": "charge-hub",
     "title": "Charge Hub",
-    "description": "Operator console for an EV charging platform: real-time charger control with confirmation-gated UI state and idempotent commands. VK Tech.",
+    "description": "Operator console for an EV charging platform: stations, chargers, hourly tariffs, orders and driver wallets, with order states that change only when the charger confirms. VK Tech.",
     "image": "/images/projects/chargehub.png",
     "categories": [
       "frontend"
     ],
     "stack": [
-      "Real-time control",
-      "Idempotent commands"
+      "Operator console",
+      "Confirmation-gated orders"
     ],
     "gitUrl": "/",
     "previewUrl": "https://charging-station-console.to-iot.com/",
@@ -200,10 +200,10 @@
     "date": "",
     "caseStudy": {
       "role": "Operator console · VK Tech (contract)",
-      "context": "Operators of an EV charging platform control chargers in real time, over networks that drop and retry.",
+      "context": "Operators of an EV charging platform run stations, chargers, tariffs and orders across their own teams, and every charge has to be paid for once.",
       "work": [
-        "Confirmation-gated UI state: the console shows a charger as changed only once the charger confirms it.",
-        "Idempotent commands, so a retried request cannot trigger a charger twice."
+        "Confirmation-gated order states: an order shows as charging or complete only once the charger confirms it, with clear states when a device is offline or busy.",
+        "Fixed a payment race condition and time-zone bugs found in testing; times now show in each operator's own zone."
       ],
       "outcome": "Live at charging-station-console.to-iot.com."
     }
@@ -240,7 +240,7 @@
     "id": 9,
     "slug": "qen",
     "title": "Qen",
-    "description": "Open-source, zero-dependency Gregorian, Ethiopian and Hijri calendar engine with accessible React components. 1.9K+ npm downloads a month.",
+    "description": "Open-source, zero-dependency Gregorian, Ethiopian and Hijri calendar engine with accessible React components. About 1K npm downloads a month.",
     "image": "",
     "categories": [
       "frontend"
@@ -262,7 +262,7 @@
         "@qen/core: a zero-dependency engine for Gregorian, Ethiopian and Hijri dates.",
         "@qen/react: accessible React components built on the engine."
       ],
-      "outcome": "1.9K+ npm downloads a month."
+      "outcome": "About 1K npm downloads a month."
     }
   },
   {
